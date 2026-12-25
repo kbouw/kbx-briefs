@@ -1,32 +1,25 @@
 # Source Health Status
 
-*Last updated: 2026-12-24 14:15 UTC*
+*Last updated: 2026-12-25 14:15 UTC*
 
 ## Summary
 
-- Healthy: 12
+- Healthy: 13
 - Degraded: 0
-- Unhealthy: 1
-
-## Unhealthy Sources
-
-### Coen Jacobs
-- **URL:** https://coenjacobs.com/blog/
-- **Consecutive failures:** 66
-- **Last success:** 2026-10-19T13:15:18.250882+00:00
-- **Last error:** [Errno -2] Name or service not known
+- Unhealthy: 0
 
 ## Healthy Sources
 
-- **Daniel Chase Hooper** — Last success: 2026-12-24 14:15 UTC
-- **Entropic Thoughts** — Last success: 2026-12-24 14:15 UTC
-- **Fabien Sanglard** — Last success: 2026-12-24 14:15 UTC
-- **Geoffrey Litt** — Last success: 2026-12-24 14:15 UTC
-- **Hacker News Best** — Last success: 2026-12-24 14:15 UTC
-- **Hugging Face Blog** — Last success: 2026-12-24 14:15 UTC
-- **Hugo Tunius** — Last success: 2026-12-24 14:15 UTC
-- **Jim Nielsen's Blog** — Last success: 2026-12-24 14:15 UTC
-- **jyn.dev** — Last success: 2026-12-24 14:15 UTC
-- **Sankalp's Blog** — Last success: 2026-12-24 14:15 UTC
-- **Sean Goedecke** — Last success: 2026-12-24 14:15 UTC
-- **Simon Willison's Weblog** — Last success: 2026-12-24 14:15 UTC
+- **Coen Jacobs** — Last success: 2026-12-25 14:15 UTC
+- **Daniel Chase Hooper** — Last success: 2026-12-25 14:15 UTC
+- **Entropic Thoughts** — Last success: 2026-12-25 14:15 UTC
+- **Fabien Sanglard** — Last success: 2026-12-25 14:15 UTC
+- **Geoffrey Litt** — Last success: 2026-12-25 14:15 UTC
+- **Hacker News Best** — Last success: 2026-12-25 14:15 UTC
+- **Hugging Face Blog** — Last success: 2026-12-25 14:15 UTC
+- **Hugo Tunius** — Last success: 2026-12-25 14:15 UTC
+- **Jim Nielsen's Blog** — Last success: 2026-12-25 14:15 UTC
+- **jyn.dev** — Last success: 2026-12-25 14:15 UTC
+- **Sankalp's Blog** — Last success: 2026-12-25 14:15 UTC
+- **Sean Goedecke** — Last success: 2026-12-25 14:15 UTC
+- **Simon Willison's Weblog** — Last success: 2026-12-25 14:15 UTC

@@ -1,6 +1,6 @@
 # Source Health Status
 
-*Last updated: 2026-12-30 14:16 UTC*
+*Last updated: 2026-12-31 14:15 UTC*
 
 ## Summary
 
@@ -10,19 +10,19 @@
 
 ## Degraded Sources
 
-- **Coen Jacobs**: 1 failure(s) ([Errno -2] Name or service not known)
+- **Coen Jacobs**: 2 failure(s) ([Errno -2] Name or service not known)
 
 ## Healthy Sources
 
-- **Daniel Chase Hooper** — Last success: 2026-12-30 14:15 UTC
-- **Entropic Thoughts** — Last success: 2026-12-30 14:15 UTC
-- **Fabien Sanglard** — Last success: 2026-12-30 14:15 UTC
-- **Geoffrey Litt** — Last success: 2026-12-30 14:15 UTC
-- **Hacker News Best** — Last success: 2026-12-30 14:15 UTC
-- **Hugging Face Blog** — Last success: 2026-12-30 14:15 UTC
-- **Hugo Tunius** — Last success: 2026-12-30 14:15 UTC
-- **Jim Nielsen's Blog** — Last success: 2026-12-30 14:15 UTC
-- **jyn.dev** — Last success: 2026-12-30 14:15 UTC
-- **Sankalp's Blog** — Last success: 2026-12-30 14:15 UTC
-- **Sean Goedecke** — Last success: 2026-12-30 14:15 UTC
-- **Simon Willison's Weblog** — Last success: 2026-12-30 14:15 UTC
+- **Daniel Chase Hooper** — Last success: 2026-12-31 14:15 UTC
+- **Entropic Thoughts** — Last success: 2026-12-31 14:15 UTC
+- **Fabien Sanglard** — Last success: 2026-12-31 14:15 UTC
+- **Geoffrey Litt** — Last success: 2026-12-31 14:15 UTC
+- **Hacker News Best** — Last success: 2026-12-31 14:15 UTC
+- **Hugging Face Blog** — Last success: 2026-12-31 14:15 UTC
+- **Hugo Tunius** — Last success: 2026-12-31 14:15 UTC
+- **Jim Nielsen's Blog** — Last success: 2026-12-31 14:15 UTC
+- **jyn.dev** — Last success: 2026-12-31 14:15 UTC
+- **Sankalp's Blog** — Last success: 2026-12-31 14:15 UTC
+- **Sean Goedecke** — Last success: 2026-12-31 14:15 UTC
+- **Simon Willison's Weblog** — Last success: 2026-12-31 14:15 UTC
